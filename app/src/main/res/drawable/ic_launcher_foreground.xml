@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- soft golden orbit glow -->
+    <path android:pathData="M25,52 C29,66 47,72 67,67 C73,65.5 80,63.5 85,61"
+        android:strokeColor="#33FFC93C" android:strokeWidth="4" android:strokeLineCap="round" android:fillColor="#00000000" />
+    <!-- glass L -->
+    <path android:pathData="M34,32 C34,27 38,24 43,24 C48,24 52,27 52,32 L52,59 C52,65 56,68 62,68 L80,65 C79,73 73,77 66,77 L46,77 C39,77 34,72 34,64 Z"
+        android:strokeColor="#CCFFFFFF" android:strokeWidth="0.8">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="43" android:startY="24" android:endX="60" android:endY="77"
+                android:startColor="#66DFF8FF" android:endColor="#4D4FC3F7" />
+        </aapt:attr>
+    </path>
+    <!-- sky inside glass -->
+    <path android:pathData="M36,32 C36,28 39,26 43,26 C47,26 50,28 50,32 L50,50 L36,50 Z"
+        android:fillColor="#3358B8E8" />
+    <!-- tree trunk -->
+    <path android:pathData="M42.6,63 L43.4,48 L45.6,48 L46.4,63 Z" android:fillColor="#FF7A5231" />
+    <!-- canopy -->
+    <path android:pathData="M37,44 a7.5,7.5 0 1,0 15,0 a7.5,7.5 0 1,0 -15,0 Z" android:fillColor="#FF2F8F34" />
+    <path android:pathData="M39,41 a5.5,5.5 0 1,0 11,0 a5.5,5.5 0 1,0 -11,0 Z" android:fillColor="#FF5DBB45" />
+    <path android:pathData="M42,38.5 a3.5,3.5 0 1,0 7,0 a3.5,3.5 0 1,0 -7,0 Z" android:fillColor="#FF9AE060" />
+    <!-- rock and moss -->
+    <path android:pathData="M35,67 C37,61 45,60 52,62 L53,70 L36,71 Z" android:fillColor="#FF6F6A5E" />
+    <path android:pathData="M35.5,65 C38,61.5 45,61 51,63 C46,62.5 40,63 37,66 Z" android:fillColor="#FF4FA33A" />
+    <!-- water pool -->
+    <path android:pathData="M40,70 L78,68.5 C76,74 71,75.5 65,75.5 L46,75.5 C42,75.5 40,73.5 40,70 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="40" android:startY="68" android:endX="60" android:endY="76"
+                android:startColor="#FF7FE3FF" android:endColor="#FF1C8FD0" />
+        </aapt:attr>
+    </path>
+    <!-- waterfall -->
+    <path android:pathData="M51,63 L55.5,63 L56,72 L50.5,72 Z" android:fillColor="#CCFFFFFF" />
+    <!-- leaf -->
+    <path android:pathData="M58,53 C56,38 67,28 85,26 C85,42 75,54 60,58 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="58" android:startY="56" android:endX="85" android:endY="26"
+                android:startColor="#FF1F8A2E" android:endColor="#FFB5F05A" />
+        </aapt:attr>
+    </path>
+    <path android:pathData="M60,56 C66,47 74,38 83,29" android:strokeColor="#66FFFFFF" android:strokeWidth="0.6" android:fillColor="#00000000" />
+    <!-- golden orbit -->
+    <path android:pathData="M25,52 C29,66 47,72 67,67 C73,65.5 80,63.5 85,61"
+        android:strokeColor="#FFFFD36B" android:strokeWidth="1.3" android:strokeLineCap="round" android:fillColor="#00000000" />
+    <!-- butterfly -->
+    <path android:pathData="M80,46 C77,41 74,43 76.5,47 C77.5,48.5 79,48 80,46 Z" android:fillColor="#FFFFF1C4" />
+    <path android:pathData="M80,46 C83,41 86,42 84,46 C83,48 81,48 80,46 Z" android:fillColor="#FFFFE9A8" />
+    <path android:pathData="M80.5,46 C82,48 84,49.5 83,50.5 C81.5,50.5 80.5,48.5 80.5,46 Z" android:fillColor="#FFFFE9A8" />
+    <path android:pathData="M86,48 a0.5,0.5 0 1,0 1,0 a0.5,0.5 0 1,0 -1,0 Z" android:fillColor="#CCFFD36B" />
+    <path android:pathData="M89,51 a0.4,0.4 0 1,0 0.8,0 a0.4,0.4 0 1,0 -0.8,0 Z" android:fillColor="#99FFD36B" />
+    <path android:pathData="M92,53.5 a0.3,0.3 0 1,0 0.6,0 a0.3,0.3 0 1,0 -0.6,0 Z" android:fillColor="#77FFD36B" />
+</vector>
